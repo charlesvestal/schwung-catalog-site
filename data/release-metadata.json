@@ -169,8 +169,8 @@
   },
   "frodhes": {
     "first_release": "2026-10-15",
-    "last_updated": "2026-11-28",
-    "version": "v0.9.15",
+    "last_updated": "2026-11-29",
+    "version": "v0.9.16",
     "release_dates": [
       "2026-10-15",
       "2026-10-15",
@@ -188,7 +188,8 @@
       "2026-11-15",
       "2026-11-17",
       "2026-11-24",
-      "2026-11-28"
+      "2026-11-28",
+      "2026-11-29"
     ],
     "releases": [
       {
@@ -275,6 +276,11 @@
         "prerelease": false,
         "published_at": "2026-11-28T01:04:41Z",
         "tag": "v0.9.15"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-11-29T14:05:18Z",
+        "tag": "v0.9.16"
       }
     ]
   },
@@ -343,8 +349,8 @@
   },
   "sfz": {
     "first_release": "2026-03-10",
-    "last_updated": "2026-10-03",
-    "version": "v0.6.6",
+    "last_updated": "2026-11-29",
+    "version": "v0.6.7",
     "release_dates": [
       "2026-03-10",
       "2026-03-12",
@@ -359,7 +365,8 @@
       "2026-08-31",
       "2026-08-31",
       "2026-09-12",
-      "2026-10-03"
+      "2026-10-03",
+      "2026-11-29"
     ],
     "releases": [
       {
@@ -431,6 +438,11 @@
         "prerelease": false,
         "published_at": "2026-10-03T08:11:20Z",
         "tag": "v0.6.6"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-11-29T13:07:49Z",
+        "tag": "v0.6.7"
       }
     ]
   },
@@ -8845,11 +8857,12 @@
   },
   "tenebrae": {
     "first_release": "2026-10-19",
-    "last_updated": "2026-11-12",
-    "version": "v1.1.1",
+    "last_updated": "2026-11-29",
+    "version": "v1.2.0",
     "release_dates": [
       "2026-10-19",
-      "2026-11-12"
+      "2026-11-12",
+      "2026-11-29"
     ],
     "releases": [
       {
@@ -8861,6 +8874,11 @@
         "prerelease": false,
         "published_at": "2026-11-12T05:34:17Z",
         "tag": "v1.1.1"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-11-29T17:10:27Z",
+        "tag": "v1.2.0"
       }
     ]
   },
