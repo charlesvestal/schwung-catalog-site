@@ -1855,13 +1855,13 @@
       "id": "beatbank",
       "name": "Beat Bank",
       "description": "Library of standard drum patterns from editable .beat files — pick a pattern, it prints one bar into Move.",
-      "author": "Mission Minnow",
+      "author": "Mission Minnow (Fork by Matt Estela)",
       "component_type": "midi_fx",
       "subcategory": "sequencer",
       "tags": [
         "drums"
       ],
-      "github_repo": "mission-minnow/beatbank",
+      "github_repo": "mestela/beatbank",
       "default_branch": "main",
       "asset_name": "beatbank-module.tar.gz",
       "min_host_version": "0.11.5"
@@ -2901,6 +2901,35 @@
       "default_branch": "master",
       "asset_name": "vial-module.tar.gz",
       "min_host_version": "1.7.3"
+    },
+    {
+      "id": "live-chopper",
+      "name": "LiveChopper",
+      "description": "Chop samples by ear, fine tune, and export to native drum rack/WAVs. Inspired by SP-404/MPC Sample/Ableton Live Simpler sample chopping workflows.",
+      "author": "iankamm",
+      "component_type": "tool",
+      "subcategory": "sampling-editing",
+      "tags": [
+        "drums",
+        "sample-based"
+      ],
+      "github_repo": "iankamm/livechopper-schwung",
+      "default_branch": "main",
+      "asset_name": "live-chopper-module.tar.gz",
+      "min_host_version": "1.7.3"
+    },
+    {
+      "id": "zikzik",
+      "name": "Zikzik",
+      "description": "Physical-modeling sound-design instrument: two coupled resonators per voice, 8 objects (string, beam, plate, membrane, tube, block, bar, bowl) x a continuous material control (rubber to metal), distortion, reverb, poly aftertouch, 30 presets and randomizers",
+      "author": "filliformes",
+      "component_type": "sound_generator",
+      "subcategory": "physical-modeling",
+      "tags": ["polyphonic"],
+      "github_repo": "filliformes/zikzik-move",
+      "default_branch": "master",
+      "asset_name": "zikzik-module.tar.gz",
+      "min_host_version": "1.0.0"
     }
   ]
 }
