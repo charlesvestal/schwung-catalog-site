@@ -4105,10 +4105,24 @@
   },
   "ai-assistant": {
     "first_release": "2026-04-18",
-    "last_updated": "unknown",
-    "version": "unknown",
-    "release_dates": [],
-    "releases": []
+    "last_updated": "2026-04-25",
+    "version": "v0.2.0",
+    "release_dates": [
+      "2026-04-18",
+      "2026-04-25"
+    ],
+    "releases": [
+      {
+        "prerelease": false,
+        "published_at": "2026-04-18T16:58:56Z",
+        "tag": "v0.1.0"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-04-25T16:19:24Z",
+        "tag": "v0.2.0"
+      }
+    ]
   },
   "303": {
     "first_release": "2026-04-21",
