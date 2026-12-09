@@ -8701,13 +8701,14 @@
   },
   "tinyvoice": {
     "first_release": "2026-10-11",
-    "last_updated": "2026-11-25",
-    "version": "v1.5.1",
+    "last_updated": "2026-12-09",
+    "version": "v1.6.0",
     "release_dates": [
       "2026-10-11",
       "2026-10-14",
       "2026-11-25",
-      "2026-11-25"
+      "2026-11-25",
+      "2026-12-09"
     ],
     "releases": [
       {
@@ -8729,6 +8730,11 @@
         "prerelease": true,
         "published_at": "2026-11-25T19:39:38Z",
         "tag": "v1.5.1"
+      },
+      {
+        "prerelease": true,
+        "published_at": "2026-12-09T11:38:53Z",
+        "tag": "v1.6.0"
       }
     ]
   },
