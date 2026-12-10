@@ -331,9 +331,19 @@
                         <li><strong>Help</strong> — on-device help for Schwung and installed modules.</li>
                         <li><strong>Screen Mirroring</strong> — quick access at <a href="http://move.local:7700/mirror" target="_blank" rel="noopener"><code>move.local:7700/mirror</code></a>.</li>
                     </ul>
-                    <p><strong>Signing in.</strong> Schwung Manager uses the same sign-in as Move Manager. If you're signed in to Move Manager at <code>move.local</code> in the same browser, you go straight in. Otherwise press <em>Show code on Move</em> and type the 6-digit code your Move shows. If Schwung's screen is open when you ask for a code, it steps aside so you can read the code on Move's screen; reopen it afterwards as usual. A sign-in lasts 30 days.</p>
+                    <p><strong>Signing in.</strong> Schwung Manager uses the same sign-in as Move Manager. If you're signed in to Move Manager at <code>move.local</code> in the same browser, you go straight in. Otherwise the sign-in page asks your Move for a code as soon as it opens; type the 6 digits your Move shows. If Schwung's screen is open, it steps aside so you can read the code on Move's screen; reopen it afterwards as usual. A sign-in lasts 30 days, and the same sign-in covers Move Manager. Use the same address for both: a sign-in at <code>move.local</code> doesn't carry over to the IP address, and the other way round.</p>
                     <p>If sign-in stops working (for example after a Move update changes Move Manager), you can switch it off over SSH with <code>touch /data/UserData/schwung/manager_auth_off</code>. While that file exists, anyone on your network can use Schwung Manager; delete it to switch sign-in back on.</p>
                     <p class="note">Settings sync between web UI and device in real time. <code>move.local:80</code> remains the stock Move manager, untouched by Schwung.</p>
+
+                    <h3>Background services</h3>
+                    <p>Some modules include a <strong>background service</strong>: a small program that keeps running whether or not the module is loaded in a slot, for example to sync files with another device. Schwung Manager starts it, keeps it running and restarts it if it crashes. It runs at low priority, away from the processor core that plays audio, so it can't cause dropouts.</p>
+                    <ul>
+                        <li>When you install a module that has a service, the service starts and the install message says so.</li>
+                        <li>If an <strong>update</strong> adds a service to a module you already had, it stays off. The module's page says <em>This update adds a background service</em>; press <em>Enable</em> if you want it.</li>
+                        <li>A module installed another way (copied in, or by another program's installer) shows <em>Service found, not enabled</em> until you enable it.</li>
+                        <li>Each module's page has a <em>Background service</em> section with its state, <em>Enable</em> / <em>Disable</em>, <em>Restart</em> and its recent log. <strong>System</strong> lists every service on the device.</li>
+                        <li>A service that keeps crashing is marked <em>failed</em> and left alone until you press <em>Restart</em>. Uninstalling a module stops its service.</li>
+                    </ul>
 
                     <h3>CPU usage</h3>
                     <p>Under <strong>System</strong>, <em>Open CPU view</em> shows where the device's processing time goes. Press <em>Start</em> to sample once a second, and press it again to stop. Nothing is measured on your behalf until you do — the timing itself is collected all the time and costs nothing, but the polling is the part with a price, so it is a button rather than something left running.</p>
