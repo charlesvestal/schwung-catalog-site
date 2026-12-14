@@ -4561,8 +4561,8 @@
   },
   "davebox-sa": {
     "first_release": "2026-09-28",
-    "last_updated": "2026-11-20",
-    "version": "v2.0.1",
+    "last_updated": "2026-12-14",
+    "version": "v2.4.1",
     "release_dates": [
       "2026-09-28",
       "2026-09-29",
@@ -4593,7 +4593,9 @@
       "2026-10-28",
       "2026-11-16",
       "2026-11-19",
-      "2026-11-20"
+      "2026-11-20",
+      "2026-12-14",
+      "2026-12-14"
     ],
     "releases": [
       {
@@ -4745,6 +4747,16 @@
         "prerelease": false,
         "published_at": "2026-11-20T22:00:29Z",
         "tag": "v2.0.1"
+      },
+      {
+        "prerelease": true,
+        "published_at": "2026-12-14T11:33:27Z",
+        "tag": "v2.4.0"
+      },
+      {
+        "prerelease": true,
+        "published_at": "2026-12-14T16:39:00Z",
+        "tag": "v2.4.1"
       }
     ],
     "channels": {
@@ -4752,7 +4764,7 @@
         "version": "v2.0.1"
       },
       "beta": {
-        "version": "dictation-addon-1"
+        "version": "v2.4.1"
       }
     }
   },
@@ -10313,6 +10325,27 @@
         "prerelease": false,
         "published_at": "2026-12-13T16:51:35Z",
         "tag": "v0.5.0"
+      }
+    ]
+  },
+  "moonivibe": {
+    "first_release": "2026-10-21",
+    "last_updated": "2026-12-14",
+    "version": "v1.0.2",
+    "release_dates": [
+      "2026-10-21",
+      "2026-12-14"
+    ],
+    "releases": [
+      {
+        "prerelease": false,
+        "published_at": "2026-10-21T05:52:47Z",
+        "tag": "v1.0.0"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-14T15:37:48Z",
+        "tag": "v1.0.2"
       }
     ]
   }
