@@ -10247,10 +10247,14 @@
   "seque": {
     "first_release": "2026-12-05",
     "last_updated": "2026-12-13",
-    "version": "v0.5.1",
+    "version": "v0.6.2",
     "release_dates": [
       "2026-12-05",
       "2026-12-07",
+      "2026-12-13",
+      "2026-12-13",
+      "2026-12-13",
+      "2026-12-13",
       "2026-12-13",
       "2026-12-13"
     ],
@@ -10274,6 +10278,41 @@
         "prerelease": false,
         "published_at": "2026-12-13T03:35:59Z",
         "tag": "v0.5.1"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-13T14:10:01Z",
+        "tag": "v0.5.2"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-13T16:00:20Z",
+        "tag": "v0.6.0"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-13T18:44:54Z",
+        "tag": "v0.6.1"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-13T19:45:59Z",
+        "tag": "v0.6.2"
+      }
+    ]
+  },
+  "pianoteq": {
+    "first_release": "2026-12-13",
+    "last_updated": "2026-12-13",
+    "version": "v0.5.0",
+    "release_dates": [
+      "2026-12-13"
+    ],
+    "releases": [
+      {
+        "prerelease": false,
+        "published_at": "2026-12-13T16:51:35Z",
+        "tag": "v0.5.0"
       }
     ]
   }
