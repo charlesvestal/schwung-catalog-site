@@ -10054,16 +10054,22 @@
   },
   "vial": {
     "first_release": "2026-11-21",
-    "last_updated": "2026-11-21",
-    "version": "v1.0",
+    "last_updated": "2026-12-16",
+    "version": "v1.1",
     "release_dates": [
-      "2026-11-21"
+      "2026-11-21",
+      "2026-12-16"
     ],
     "releases": [
       {
         "prerelease": false,
         "published_at": "2026-11-21T15:13:00Z",
         "tag": "v1.0"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-16T17:59:37Z",
+        "tag": "v1.1"
       }
     ]
   },
