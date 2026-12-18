@@ -8191,18 +8191,129 @@
       }
     ]
   },
-  "chonk": {
-    "first_release": "2026-09-21",
-    "last_updated": "2026-09-21",
-    "version": "v0.1.0",
+  "plank-player": {
+    "first_release": "2026-12-15",
+    "last_updated": "2026-12-16",
+    "version": "v0.3.1",
     "release_dates": [
-      "2026-09-21"
+      "2026-12-15",
+      "2026-12-16"
     ],
     "releases": [
       {
         "prerelease": false,
-        "published_at": "2026-09-21T04:06:12Z",
-        "tag": "v0.1.0"
+        "published_at": "2026-12-15T15:51:07Z",
+        "tag": "v0.3.0"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-16T15:58:35Z",
+        "tag": "v0.3.1"
+      }
+    ]
+  },
+  "plank": {
+    "first_release": "2026-12-15",
+    "last_updated": "2026-12-16",
+    "version": "v0.3.1",
+    "release_dates": [
+      "2026-12-15",
+      "2026-12-16"
+    ],
+    "releases": [
+      {
+        "prerelease": false,
+        "published_at": "2026-12-15T15:51:07Z",
+        "tag": "v0.3.0"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-16T15:58:35Z",
+        "tag": "v0.3.1"
+      }
+    ]
+  },
+  "plank-amp": {
+    "first_release": "2026-12-15",
+    "last_updated": "2026-12-16",
+    "version": "v0.3.1",
+    "release_dates": [
+      "2026-12-15",
+      "2026-12-16"
+    ],
+    "releases": [
+      {
+        "prerelease": false,
+        "published_at": "2026-12-15T15:51:07Z",
+        "tag": "v0.3.0"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-16T15:58:35Z",
+        "tag": "v0.3.1"
+      }
+    ]
+  },
+  "hatchet-player": {
+    "first_release": "2026-12-15",
+    "last_updated": "2026-12-16",
+    "version": "v0.3.1",
+    "release_dates": [
+      "2026-12-15",
+      "2026-12-16"
+    ],
+    "releases": [
+      {
+        "prerelease": false,
+        "published_at": "2026-12-15T15:51:16Z",
+        "tag": "v0.3.0"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-16T15:58:29Z",
+        "tag": "v0.3.1"
+      }
+    ]
+  },
+  "hatchet": {
+    "first_release": "2026-12-15",
+    "last_updated": "2026-12-16",
+    "version": "v0.3.1",
+    "release_dates": [
+      "2026-12-15",
+      "2026-12-16"
+    ],
+    "releases": [
+      {
+        "prerelease": false,
+        "published_at": "2026-12-15T15:51:16Z",
+        "tag": "v0.3.0"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-16T15:58:29Z",
+        "tag": "v0.3.1"
+      }
+    ]
+  },
+  "hatchet-amp": {
+    "first_release": "2026-12-15",
+    "last_updated": "2026-12-16",
+    "version": "v0.3.1",
+    "release_dates": [
+      "2026-12-15",
+      "2026-12-16"
+    ],
+    "releases": [
+      {
+        "prerelease": false,
+        "published_at": "2026-12-15T15:51:16Z",
+        "tag": "v0.3.0"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-16T15:58:29Z",
+        "tag": "v0.3.1"
       }
     ]
   },
@@ -10358,6 +10469,27 @@
         "prerelease": false,
         "published_at": "2026-12-14T15:37:48Z",
         "tag": "v1.0.2"
+      }
+    ]
+  },
+  "fivefold": {
+    "first_release": "2026-12-15",
+    "last_updated": "2026-12-16",
+    "version": "v0.2.0",
+    "release_dates": [
+      "2026-12-15",
+      "2026-12-16"
+    ],
+    "releases": [
+      {
+        "prerelease": false,
+        "published_at": "2026-12-15T03:22:09Z",
+        "tag": "v0.1.0"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-16T13:43:36Z",
+        "tag": "v0.2.0"
       }
     ]
   }
