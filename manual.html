@@ -801,18 +801,19 @@
 
                 <section class="manual-section" id="surfaces">
                     <h2>14 · Control surfaces &amp; CC map</h2>
-                    <p>A controller on Move's USB-A port can drive Schwung's parameters in two ways. An <strong>OXI E16</strong> or a <strong>Faderfox EC4</strong> can be a full <em>surface</em>: its knobs edit what you are looking at, with names and values on the device's own screen. <strong>Any</strong> MIDI controller can be used through the <strong>CC map</strong>, which binds a controller knob to one parameter.</p>
-                    <p>Choose in <strong>Global Settings → Surfaces → Surface</strong>: <em>CC Only</em> (no surface; the CC map still works), <em>E16</em> or <em>EC4</em>.</p>
+                    <p>A controller on Move's USB-A port can drive Schwung's parameters in two ways. An <strong>OXI E16</strong>, a <strong>Faderfox EC4</strong> or a <strong>Novation Launch Control XL 3</strong> can be a full <em>surface</em>: its knobs edit what you are looking at, with names and values on the device's own screen. <strong>Any</strong> MIDI controller can be used through the <strong>CC map</strong>, which binds a controller knob to one parameter.</p>
+                    <p>Choose in <strong>Global Settings → Surfaces → Surface</strong>: <em>CC Only</em> (no surface; the CC map still works), <em>E16</em>, <em>EC4</em> or <em>LCXL3</em>.</p>
 
                     <h3>Connecting</h3>
                     <ul>
                         <li><strong>OXI E16</strong> — first turn off its <em>USB Multi Port</em> (on the E16: <kbd>Shift</kbd> → Conf → MIDI → USB Multi Port → Off). Move's USB-A port cannot send SysEx to a multi-port device. Once plugged in, the E16 switches into remote mode by itself and recovers from an unplug.</li>
                         <li><strong>Faderfox EC4</strong> — needs Schwung's setup installed once: <strong>Global Settings → Surfaces → EC4 Setup</strong>, then follow the steps on screen. The setup goes into EC4 setup 13 by default. Selecting another setup on the EC4 releases it, and selecting 13 again brings Schwung back.</li>
+                        <li><strong>Launch Control XL 3</strong> — plug it straight into USB-A; no setup is needed. Schwung puts it in its DAW mode. Picking one of its own custom modes hands it back to you, and the <em>Mode</em> button's DAW page brings Schwung back.</li>
                     </ul>
                     <p><strong>Follow Focus</strong> (same section) makes the surface follow whatever module Move's screen is showing, instead of navigating on its own.</p>
 
                     <h3>Layouts</h3>
-                    <p><strong>Surface Nav</strong> chooses how the knobs are arranged, separately for each device:</p>
+                    <p><strong>Surface Nav</strong> chooses how the knobs are arranged on the E16 and EC4, separately for each device. The Launch Control XL 3 has its own fixed layout (see below), so Surface Nav and Custom pages do not apply to it.</p>
                     <table class="shortcut-table">
                         <thead><tr><th>Layout</th><th>What the knobs do</th></tr></thead>
                         <tbody>
@@ -831,7 +832,7 @@
                     </ul>
 
                     <h3>Mixer</h3>
-                    <p>A quick <em>tap</em> of <kbd>Shift</kbd> on either surface switches between the module's knobs and the <strong>Mixer</strong>: one column per slot.</p>
+                    <p>On the E16 and EC4, a quick <em>tap</em> of <kbd>Shift</kbd> switches between the module's knobs and the <strong>Mixer</strong>: one column per slot.</p>
                     <table class="shortcut-table">
                         <thead><tr><th>Row</th><th>Turn</th><th>Push</th><th><kbd>Shift</kbd></th></tr></thead>
                         <tbody>
@@ -842,6 +843,23 @@
                         </tbody>
                     </table>
                     <p>Switching a control off keeps its setting: the knob shows it greyed, you can still turn it while it is off, and a second push brings it back. The <strong>master filter</strong> is a DJ-style sweep, low-pass to the left and high-pass to the right, and is also in <strong>Master FX Settings → Filter</strong>.</p>
+
+                    <h3>Launch Control XL 3</h3>
+                    <table class="shortcut-table">
+                        <thead><tr><th>Control</th><th>What it does</th></tr></thead>
+                        <tbody>
+                            <tr><td>Encoder rows 1–3</td><td>Three of the module's pages, each the page Move's own eight knobs show</td></tr>
+                            <tr><td><kbd>Page</kbd> up / down</td><td>Previous / next three pages</td></tr>
+                            <tr><td><kbd>Track</kbd> left / right</td><td>Previous / next slot</td></tr>
+                            <tr><td>Top button row</td><td>The slot's modules, in chain order (<kbd>Shift</kbd>: the ninth onwards)</td></tr>
+                            <tr><td>Bottom button row</td><td>Buttons 1–4 mute slots 1–4, buttons 5–8 solo them</td></tr>
+                            <tr><td>Faders 1–4</td><td>Slot volumes</td></tr>
+                            <tr><td>Faders 5, 6</td><td>The current slot's Send A and B (<kbd>Shift</kbd>: Return A and B)</td></tr>
+                            <tr><td>Fader 7 / 8</td><td>The current slot's pan / the master filter</td></tr>
+                            <tr><td><kbd>Shift</kbd> + encoder</td><td>Shows the parameter without changing it</td></tr>
+                        </tbody>
+                    </table>
+                    <p>The encoders don't push, so a switch or a choice is changed by turning. The faders aren't motorised: a fader does nothing until it reaches the value it controls, and the screen tells you which way to move it (<em>Move fader up</em> / <em>down</em>).</p>
 
                     <h3>CC map (any controller)</h3>
                     <ul>
