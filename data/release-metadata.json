@@ -10498,5 +10498,140 @@
         "tag": "v0.2.0"
       }
     ]
+  },
+  "efos": {
+    "first_release": "2026-12-16",
+    "last_updated": "2026-12-16",
+    "version": "v1.0.2",
+    "release_dates": [
+      "2026-12-16",
+      "2026-12-16",
+      "2026-12-16"
+    ],
+    "releases": [
+      {
+        "prerelease": false,
+        "published_at": "2026-12-16T14:34:45Z",
+        "tag": "v1.0.0"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-16T20:25:12Z",
+        "tag": "v1.0.1"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-16T21:03:48Z",
+        "tag": "v1.0.2"
+      }
+    ]
+  },
+  "tinykaraoke": {
+    "first_release": "2026-12-18",
+    "last_updated": "2026-12-19",
+    "version": "v0.3.0",
+    "release_dates": [
+      "2026-12-18",
+      "2026-12-18",
+      "2026-12-18",
+      "2026-12-18",
+      "2026-12-18",
+      "2026-12-18",
+      "2026-12-19"
+    ],
+    "releases": [
+      {
+        "prerelease": false,
+        "published_at": "2026-12-18T11:53:31Z",
+        "tag": "v0.1.0"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-18T14:11:26Z",
+        "tag": "v0.1.1"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-18T15:02:49Z",
+        "tag": "v0.1.2"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-18T16:20:38Z",
+        "tag": "v0.2.0"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-18T16:39:26Z",
+        "tag": "v0.2.1"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-18T17:20:01Z",
+        "tag": "v0.2.2"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-19T08:33:30Z",
+        "tag": "v0.3.0"
+      }
+    ]
+  },
+  "moonds800": {
+    "first_release": "2026-11-03",
+    "last_updated": "2026-12-19",
+    "version": "v0.1.8",
+    "release_dates": [
+      "2026-11-03",
+      "2026-11-04",
+      "2026-11-30",
+      "2026-12-14",
+      "2026-12-14",
+      "2026-12-14",
+      "2026-12-14",
+      "2026-12-19"
+    ],
+    "releases": [
+      {
+        "prerelease": false,
+        "published_at": "2026-11-03T19:50:01Z",
+        "tag": "v0.1.0"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-11-04T16:20:53Z",
+        "tag": "v0.1.1"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-11-30T20:24:59Z",
+        "tag": "v0.1.2"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-14T15:36:58Z",
+        "tag": "v0.1.4"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-14T19:51:40Z",
+        "tag": "v0.1.5"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-14T20:10:43Z",
+        "tag": "v0.1.6"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-14T23:06:24Z",
+        "tag": "v0.1.7"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-19T16:41:26Z",
+        "tag": "v0.1.8"
+      }
+    ]
   }
 }

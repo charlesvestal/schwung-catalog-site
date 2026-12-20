@@ -1,7 +1,7 @@
 {
   "omega": 1232,
-  "dexed": 5556,
-  "frodhes": 17684,
+  "dexed": 5557,
+  "frodhes": 17703,
   "sf2": 4334,
   "sfz": 4599,
   "m8": 3834,
@@ -70,7 +70,7 @@
   "chowtape": 3160,
   "ambiotica": 3499,
   "filter": 2289,
-  "wurl": 2879,
+  "wurl": 2880,
   "denis": 3224,
   "genera": 2992,
   "euclidrum": 4676,
@@ -132,7 +132,7 @@
   "maze_seq": 1215,
   "maze_seq_lite": 1219,
   "maze-voice": 1108,
-  "jp8000": 1340,
+  "jp8000": 1341,
   "hank": 860,
   "pixel-walkers": 845,
   "monksynth": 994,
@@ -200,5 +200,8 @@
   "seque": 154,
   "pianoteq": 105,
   "moonivibe": 103,
-  "fivefold": 66
+  "fivefold": 66,
+  "efos": 22,
+  "tinykaraoke": 19,
+  "moonds800": 22
 }
