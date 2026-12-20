@@ -4573,8 +4573,8 @@
   },
   "davebox-sa": {
     "first_release": "2026-09-28",
-    "last_updated": "2026-12-14",
-    "version": "v2.4.1",
+    "last_updated": "2026-12-20",
+    "version": "v2.5.0",
     "release_dates": [
       "2026-09-28",
       "2026-09-29",
@@ -4607,7 +4607,8 @@
       "2026-11-19",
       "2026-11-20",
       "2026-12-14",
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-20"
     ],
     "releases": [
       {
@@ -4769,11 +4770,16 @@
         "prerelease": true,
         "published_at": "2026-12-14T16:39:00Z",
         "tag": "v2.4.1"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-20T14:17:16Z",
+        "tag": "v2.5.0"
       }
     ],
     "channels": {
       "stable": {
-        "version": "v2.0.1"
+        "version": "v2.5.0"
       },
       "beta": {
         "version": "v2.4.1"
@@ -10387,8 +10393,8 @@
   },
   "seque": {
     "first_release": "2026-12-05",
-    "last_updated": "2026-12-13",
-    "version": "v0.6.2",
+    "last_updated": "2026-12-20",
+    "version": "v0.7.0",
     "release_dates": [
       "2026-12-05",
       "2026-12-07",
@@ -10397,7 +10403,8 @@
       "2026-12-13",
       "2026-12-13",
       "2026-12-13",
-      "2026-12-13"
+      "2026-12-13",
+      "2026-12-20"
     ],
     "releases": [
       {
@@ -10439,6 +10446,11 @@
         "prerelease": false,
         "published_at": "2026-12-13T19:45:59Z",
         "tag": "v0.6.2"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-20T15:18:40Z",
+        "tag": "v0.7.0"
       }
     ]
   },
@@ -10528,8 +10540,8 @@
   },
   "tinykaraoke": {
     "first_release": "2026-12-18",
-    "last_updated": "2026-12-19",
-    "version": "v0.3.0",
+    "last_updated": "2026-12-20",
+    "version": "v0.5.0",
     "release_dates": [
       "2026-12-18",
       "2026-12-18",
@@ -10537,7 +10549,9 @@
       "2026-12-18",
       "2026-12-18",
       "2026-12-18",
-      "2026-12-19"
+      "2026-12-19",
+      "2026-12-20",
+      "2026-12-20"
     ],
     "releases": [
       {
@@ -10574,6 +10588,16 @@
         "prerelease": false,
         "published_at": "2026-12-19T08:33:30Z",
         "tag": "v0.3.0"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-20T14:13:21Z",
+        "tag": "v0.4.0"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-20T14:44:21Z",
+        "tag": "v0.5.0"
       }
     ]
   },
