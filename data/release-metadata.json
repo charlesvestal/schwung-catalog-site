@@ -10699,5 +10699,20 @@
         "tag": "v0.1.8"
       }
     ]
+  },
+  "shmove": {
+    "first_release": "2026-12-22",
+    "last_updated": "2026-12-22",
+    "version": "v0.11.1",
+    "release_dates": [
+      "2026-12-22"
+    ],
+    "releases": [
+      {
+        "prerelease": false,
+        "published_at": "2026-12-22T15:33:47Z",
+        "tag": "v0.11.1"
+      }
+    ]
   }
 }
