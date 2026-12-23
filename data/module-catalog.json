@@ -435,6 +435,18 @@
       "min_host_version": "0.3.0"
     },
     {
+      "id": "orbit-rooms",
+      "name": "Orbit Rooms",
+      "description": "Stereo spatial effect with moving paths, fixed placement, Doppler, and algorithmic room reverb",
+      "author": "Andre Louis (OnjMusic)",
+      "component_type": "audio_fx",
+      "subcategory": "reverb",
+      "github_repo": "OnjLouis/orbit-rooms",
+      "default_branch": "main",
+      "asset_name": "orbit-rooms-module.tar.gz",
+      "min_host_version": "1.9.2"
+    },
+    {
       "id": "tapedelay",
       "name": "TapeDelay",
       "description": "Tape delay with flutter and tone shaping. Light on CPU — fits on every slot.",
@@ -545,6 +557,21 @@
       "default_branch": "main",
       "asset_name": "hera-module.tar.gz",
       "min_host_version": "0.3.0"
+    },
+    {
+      "id": "harmonic-thread",
+      "name": "Harmonic Thread",
+      "description": "Additive and phase-modulated synth with 128 Factory presets, 128 GM instruments, and eight drum kits",
+      "author": "Andre Louis (OnjMusic)",
+      "component_type": "sound_generator",
+      "subcategory": "polysynth",
+      "tags": [
+        "drums"
+      ],
+      "github_repo": "OnjLouis/harmonic-thread",
+      "default_branch": "main",
+      "asset_name": "harmonic-thread-module.tar.gz",
+      "min_host_version": "1.9.2"
     },
     {
       "id": "surge",
@@ -3012,7 +3039,7 @@
     {
       "id": "seque",
       "name": "Seque",
-      "description": "16-track MIDI step sequencer for USB gear and Move's own tracks, with Moono, a built-in Moog-style mono synth: Notes, Chords, Arp, Euclid, Gen, GEARS and Drum modes, 8 patterns a track, grooves, per-track CC knobs and LFOs, recording and Capture. A browser page (move.local:7700) for your projects and your gear's CC profiles, made straight from midi.guide charts",
+      "description": "16-track MIDI step sequencer for USB gear and Move's own tracks, with two built-in synths, Moono (a Moog-style mono synth) and Dromo (a drum synth with its own sequencer and patch bay): Notes, Chords, Arp, Euclid, Gen, GEARS and Drum modes, 8 patterns a track, grooves, per-track CC knobs and LFOs, recording and Capture. A browser page (move.local:7700) for your projects and your gear's CC profiles, made straight from midi.guide charts",
       "author": "jmattchan",
       "component_type": "tool",
       "subcategory": "sequencer",
@@ -3114,6 +3141,78 @@
       "default_branch": "main",
       "asset_name": "shmove-module.tar.gz",
       "min_host_version": "1.9.4"
+    },
+    {
+      "id": "comp",
+      "name": "Comp",
+      "description": "Soft-knee compressor for guitar, with auto makeup, parallel mix and a gain reduction meter",
+      "author": "Torgeir Thoresen",
+      "component_type": "audio_fx",
+      "subcategory": "dynamics",
+      "github_repo": "torgeir/schwung-extra",
+      "default_branch": "main",
+      "asset_name": "comp-module.tar.gz",
+      "min_host_version": "1.7.3"
+    },
+    {
+      "id": "para-eq",
+      "name": "Para EQ",
+      "description": "Parametric EQ: high/low-pass and four bands with frequency, gain and Q",
+      "author": "Torgeir Thoresen",
+      "component_type": "audio_fx",
+      "subcategory": "filter-eq",
+      "github_repo": "torgeir/schwung-extra",
+      "default_branch": "main",
+      "asset_name": "para-eq-module.tar.gz",
+      "min_host_version": "1.7.3"
+    },
+    {
+      "id": "double-tap",
+      "name": "Double Tap",
+      "description": "Two-tap delay: each tap's time a note division or ms, per-tap level and pan, feedback, tone, duck",
+      "author": "Torgeir Thoresen",
+      "component_type": "audio_fx",
+      "subcategory": "delay-echo",
+      "github_repo": "torgeir/schwung-extra",
+      "default_branch": "main",
+      "asset_name": "double-tap-module.tar.gz",
+      "min_host_version": "1.7.3"
+    },
+    {
+      "id": "octaver",
+      "name": "Octaver",
+      "description": "Analog-style octave down for guitar (monophonic, zero latency), with dry and octave levels",
+      "author": "Torgeir Thoresen",
+      "component_type": "audio_fx",
+      "subcategory": "utility",
+      "github_repo": "torgeir/schwung-extra",
+      "default_branch": "main",
+      "asset_name": "octaver-module.tar.gz",
+      "min_host_version": "1.7.3"
+    },
+    {
+      "id": "lozzy",
+      "name": "Lozzy",
+      "description": "Spectral codec degradation: fewer partials, lower bandwidth, coarse bits, dropped or repeating packets, freeze",
+      "author": "Torgeir Thoresen",
+      "component_type": "audio_fx",
+      "subcategory": "granular-spectral",
+      "github_repo": "torgeir/schwung-extra",
+      "default_branch": "main",
+      "asset_name": "lozzy-module.tar.gz",
+      "min_host_version": "1.10.0"
+    },
+    {
+      "id": "haze",
+      "name": "Haze",
+      "description": "Ambient reverb that blooms in after the note, with pitched particles for shimmer, ensemble, and lossy codec and worn-tape stages",
+      "author": "Torgeir Thoresen",
+      "component_type": "audio_fx",
+      "subcategory": "reverb",
+      "github_repo": "torgeir/schwung-extra",
+      "default_branch": "main",
+      "asset_name": "haze-module.tar.gz",
+      "min_host_version": "1.10.0"
     }
   ]
 }
