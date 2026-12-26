@@ -2665,16 +2665,22 @@
   },
   "move-it-cat": {
     "first_release": "2026-12-22",
-    "last_updated": "2026-12-22",
-    "version": "stable",
+    "last_updated": "2026-12-26",
+    "version": "v1.4",
     "release_dates": [
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-26"
     ],
     "releases": [
       {
         "prerelease": false,
         "published_at": "2026-12-22T21:09:45Z",
         "tag": "stable"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-26T05:26:41Z",
+        "tag": "v1.4"
       }
     ]
   },
@@ -3961,16 +3967,22 @@
   },
   "play-it-cat": {
     "first_release": "2026-12-22",
-    "last_updated": "2026-12-22",
-    "version": "stable",
+    "last_updated": "2026-12-26",
+    "version": "v1.4",
     "release_dates": [
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-26"
     ],
     "releases": [
       {
         "prerelease": false,
         "published_at": "2026-12-22T21:11:48Z",
         "tag": "stable"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-26T05:27:04Z",
+        "tag": "v1.4"
       }
     ]
   },
