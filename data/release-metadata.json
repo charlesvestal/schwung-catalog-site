@@ -11129,8 +11129,11 @@
   "bitlock-standalone": {
     "first_release": "2026-12-29",
     "last_updated": "2026-12-29",
-    "version": "v0.14.0",
+    "version": "v0.16.0",
     "release_dates": [
+      "2026-12-29",
+      "2026-12-29",
+      "2026-12-29",
       "2026-12-29",
       "2026-12-29",
       "2026-12-29"
@@ -11150,6 +11153,21 @@
         "prerelease": false,
         "published_at": "2026-12-29T11:40:34Z",
         "tag": "v0.14.0"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-29T20:28:24Z",
+        "tag": "v0.15.0"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-29T21:38:45Z",
+        "tag": "v0.15.1"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-29T22:29:47Z",
+        "tag": "v0.16.0"
       }
     ]
   },
