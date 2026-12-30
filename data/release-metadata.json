@@ -4669,11 +4669,12 @@
   },
   "krautdrums": {
     "first_release": "2026-05-13",
-    "last_updated": "2026-05-13",
-    "version": "v0.1.1",
+    "last_updated": "2026-12-30",
+    "version": "v0.2.0",
     "release_dates": [
       "2026-05-13",
-      "2026-05-13"
+      "2026-05-13",
+      "2026-12-30"
     ],
     "releases": [
       {
@@ -4685,6 +4686,11 @@
         "prerelease": false,
         "published_at": "2026-05-13T19:38:47Z",
         "tag": "v0.1.1"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-30T12:24:40Z",
+        "tag": "v0.2.0"
       }
     ]
   },
@@ -5743,10 +5749,15 @@
   "movy-xd": {
     "first_release": "2026-12-29",
     "last_updated": "2026-12-30",
-    "version": "v0.41.0",
+    "version": "v0.44.0",
     "release_dates": [
       "2026-12-29",
       "2026-12-29",
+      "2026-12-30",
+      "2026-12-30",
+      "2026-12-30",
+      "2026-12-30",
+      "2026-12-30",
       "2026-12-30"
     ],
     "releases": [
@@ -5764,6 +5775,31 @@
         "prerelease": false,
         "published_at": "2026-12-30T00:23:35Z",
         "tag": "v0.41.0"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-30T11:50:10Z",
+        "tag": "v0.42.0"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-30T12:37:54Z",
+        "tag": "v0.42.1"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-30T15:33:24Z",
+        "tag": "v0.43.0"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-30T16:08:19Z",
+        "tag": "v0.43.1"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-30T17:13:12Z",
+        "tag": "v0.44.0"
       }
     ]
   },
@@ -10744,12 +10780,13 @@
   },
   "efos": {
     "first_release": "2026-12-16",
-    "last_updated": "2026-12-16",
-    "version": "v1.0.2",
+    "last_updated": "2026-12-30",
+    "version": "v1.0.55",
     "release_dates": [
       "2026-12-16",
       "2026-12-16",
-      "2026-12-16"
+      "2026-12-16",
+      "2026-12-30"
     ],
     "releases": [
       {
@@ -10766,6 +10803,11 @@
         "prerelease": false,
         "published_at": "2026-12-16T21:03:48Z",
         "tag": "v1.0.2"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-30T14:54:50Z",
+        "tag": "v1.0.55"
       }
     ]
   },
