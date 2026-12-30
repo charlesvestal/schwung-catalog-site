@@ -5742,11 +5742,12 @@
   },
   "movy-xd": {
     "first_release": "2026-12-29",
-    "last_updated": "2026-12-29",
-    "version": "v0.40.0",
+    "last_updated": "2026-12-30",
+    "version": "v0.41.0",
     "release_dates": [
       "2026-12-29",
-      "2026-12-29"
+      "2026-12-29",
+      "2026-12-30"
     ],
     "releases": [
       {
@@ -5758,6 +5759,11 @@
         "prerelease": false,
         "published_at": "2026-12-29T14:50:33Z",
         "tag": "v0.40.0"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-30T00:23:35Z",
+        "tag": "v0.41.0"
       }
     ]
   },
