@@ -5760,8 +5760,8 @@
   },
   "movy-xd": {
     "first_release": "2026-12-29",
-    "last_updated": "2026-12-30",
-    "version": "v0.44.0",
+    "last_updated": "2026-12-31",
+    "version": "v0.45.1",
     "release_dates": [
       "2026-12-29",
       "2026-12-29",
@@ -5770,7 +5770,9 @@
       "2026-12-30",
       "2026-12-30",
       "2026-12-30",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31",
+      "2026-12-31"
     ],
     "releases": [
       {
@@ -5812,6 +5814,16 @@
         "prerelease": false,
         "published_at": "2026-12-30T17:13:12Z",
         "tag": "v0.44.0"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-31T09:07:12Z",
+        "tag": "v0.45.0"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-31T09:28:34Z",
+        "tag": "v0.45.1"
       }
     ]
   },
@@ -11105,6 +11117,33 @@
       }
     ]
   },
+  "line-in-mixer": {
+    "first_release": "2026-10-13",
+    "last_updated": "2026-12-30",
+    "version": "v0.2.2",
+    "release_dates": [
+      "2026-10-13",
+      "2026-10-19",
+      "2026-12-30"
+    ],
+    "releases": [
+      {
+        "prerelease": false,
+        "published_at": "2026-10-13T09:09:21Z",
+        "tag": "v0.2.0"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-10-19T21:58:24Z",
+        "tag": "v0.2.1"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-30T10:47:28Z",
+        "tag": "v0.2.2"
+      }
+    ]
+  },
   "tinyvisuals": {
     "first_release": "2026-12-23",
     "last_updated": "2026-12-24",
@@ -11261,6 +11300,183 @@
         "prerelease": false,
         "published_at": "2026-12-28T21:43:38Z",
         "tag": "v0.2.1"
+      }
+    ]
+  },
+  "pad-screensaver": {
+    "first_release": "2026-11-26",
+    "last_updated": "2026-11-26",
+    "version": "v0.1.0",
+    "release_dates": [
+      "2026-11-26"
+    ],
+    "releases": [
+      {
+        "prerelease": false,
+        "published_at": "2026-11-26T09:18:12Z",
+        "tag": "v0.1.0"
+      }
+    ]
+  },
+  "freakytweaker": {
+    "first_release": "2026-12-30",
+    "last_updated": "2026-12-30",
+    "version": "v1.14.0",
+    "release_dates": [
+      "2026-12-30"
+    ],
+    "releases": [
+      {
+        "prerelease": false,
+        "published_at": "2026-12-30T11:27:13Z",
+        "tag": "v1.14.0"
+      }
+    ]
+  },
+  "ikarem": {
+    "first_release": "2026-12-30",
+    "last_updated": "2026-12-30",
+    "version": "v0.3.1",
+    "release_dates": [
+      "2026-12-30",
+      "2026-12-30",
+      "2026-12-30"
+    ],
+    "releases": [
+      {
+        "prerelease": false,
+        "published_at": "2026-12-30T12:47:04Z",
+        "tag": "v0.2.0"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-30T13:07:45Z",
+        "tag": "v0.3.0"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-30T13:16:20Z",
+        "tag": "v0.3.1"
+      }
+    ]
+  },
+  "interim": {
+    "first_release": "2026-12-31",
+    "last_updated": "2026-12-31",
+    "version": "v0.4.0",
+    "release_dates": [
+      "2026-12-31",
+      "2026-12-31"
+    ],
+    "releases": [
+      {
+        "prerelease": false,
+        "published_at": "2026-12-31T00:41:22Z",
+        "tag": "v0.3.0"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-31T01:23:13Z",
+        "tag": "v0.4.0"
+      }
+    ]
+  },
+  "mello": {
+    "first_release": "2026-05-25",
+    "last_updated": "2026-12-31",
+    "version": "v0.1.9",
+    "release_dates": [
+      "2026-05-25",
+      "2026-05-25",
+      "2026-05-25",
+      "2026-05-25",
+      "2026-05-26",
+      "2026-07-05",
+      "2026-10-22",
+      "2026-12-31"
+    ],
+    "releases": [
+      {
+        "prerelease": false,
+        "published_at": "2026-05-25T04:17:56Z",
+        "tag": "v0.1.0"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-05-25T04:51:53Z",
+        "tag": "v0.1.1"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-05-25T21:37:11Z",
+        "tag": "v0.1.2"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-05-25T23:05:14Z",
+        "tag": "v0.1.5"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-05-26T01:31:37Z",
+        "tag": "v0.1.6"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-07-05T02:58:44Z",
+        "tag": "v0.1.7"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-10-22T17:51:59Z",
+        "tag": "v0.1.8"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-31T01:56:03Z",
+        "tag": "v0.1.9"
+      }
+    ]
+  },
+  "genloss": {
+    "first_release": "2026-12-31",
+    "last_updated": "2026-12-31",
+    "version": "v0.3.0",
+    "release_dates": [
+      "2026-12-31",
+      "2026-12-31",
+      "2026-12-31"
+    ],
+    "releases": [
+      {
+        "prerelease": false,
+        "published_at": "2026-12-31T01:48:29Z",
+        "tag": "v0.1.0"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-31T02:17:22Z",
+        "tag": "v0.2.0"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2026-12-31T02:38:32Z",
+        "tag": "v0.3.0"
+      }
+    ]
+  },
+  "forgie": {
+    "first_release": "2026-12-31",
+    "last_updated": "2026-12-31",
+    "version": "v0.1.0",
+    "release_dates": [
+      "2026-12-31"
+    ],
+    "releases": [
+      {
+        "prerelease": false,
+        "published_at": "2026-12-31T03:16:46Z",
+        "tag": "v0.1.0"
       }
     ]
   }
