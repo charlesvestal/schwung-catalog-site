@@ -10828,13 +10828,14 @@
   },
   "efos": {
     "first_release": "2026-12-16",
-    "last_updated": "2026-12-30",
-    "version": "v1.0.55",
+    "last_updated": "2027-01-01",
+    "version": "v1.0.60",
     "release_dates": [
       "2026-12-16",
       "2026-12-16",
       "2026-12-16",
-      "2026-12-30"
+      "2026-12-30",
+      "2027-01-01"
     ],
     "releases": [
       {
@@ -10856,6 +10857,11 @@
         "prerelease": false,
         "published_at": "2026-12-30T14:54:50Z",
         "tag": "v1.0.55"
+      },
+      {
+        "prerelease": false,
+        "published_at": "2027-01-01T23:44:47Z",
+        "tag": "v1.0.60"
       }
     ]
   },
